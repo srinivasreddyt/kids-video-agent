@@ -373,8 +373,7 @@ def build_description(meta: dict) -> str:
         if i == 0:
             lyrics.append(f"[Chorus]\n{meta['chorus']['lyrics']}")
     return (f"{meta['description']}\n\nLyrics\n" + "\n\n".join(lyrics) +
-            f"\n\nSubscribe to {CHANNEL} for a new kids song every day!\n"
-            "The art, music and voice in this video are AI-generated.\n\n"
+            f"\n\nSubscribe to {CHANNEL} for a new kids song every day!\n\n"
             "#nurseryrhymes #kidssongs #toddlersongs")[:4900]
 
 
